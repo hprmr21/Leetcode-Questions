@@ -46,4 +46,12 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/hprmr21/Leetcode-Questions/tree/master/0148-sort-list) |
+## Array
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/hprmr21/Leetcode-Questions/tree/master/0704-binary-search) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/hprmr21/Leetcode-Questions/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
