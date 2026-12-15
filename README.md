@@ -5,6 +5,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/hprmr21/Leetcode-Questions/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/hprmr21/Leetcode-Questions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/hprmr21/Leetcode-Questions/tree/master/0142-linked-list-cycle-ii) |
 ## Linked List
@@ -58,9 +59,14 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/hprmr21/Leetcode-Questions/tree/master/0013-roman-to-integer) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/hprmr21/Leetcode-Questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/hprmr21/Leetcode-Questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Math
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/hprmr21/Leetcode-Questions/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
