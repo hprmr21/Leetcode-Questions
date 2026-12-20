@@ -35,6 +35,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/hprmr21/Leetcode-Questions/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/hprmr21/Leetcode-Questions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/hprmr21/Leetcode-Questions/tree/master/0234-palindrome-linked-list) |
 ## Divide and Conquer
@@ -72,6 +73,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/hprmr21/Leetcode-Questions/tree/master/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/hprmr21/Leetcode-Questions/tree/master/0050-powx-n) |
 ## Dynamic Programming
 |  |
 | ------- |
