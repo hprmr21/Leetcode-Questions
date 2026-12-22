@@ -24,6 +24,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/hprmr21/Leetcode-Questions/tree/master/0005-longest-palindromic-substring) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/hprmr21/Leetcode-Questions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0042-trapping-rain-water](https://github.com/hprmr21/Leetcode-Questions/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/hprmr21/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/hprmr21/Leetcode-Questions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/hprmr21/Leetcode-Questions/tree/master/0142-linked-list-cycle-ii) |
@@ -32,6 +33,7 @@
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/hprmr21/Leetcode-Questions/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/hprmr21/Leetcode-Questions/tree/master/0234-palindrome-linked-list) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/hprmr21/Leetcode-Questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Recursion
@@ -56,6 +58,7 @@
 ## Array
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/hprmr21/Leetcode-Questions/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/hprmr21/Leetcode-Questions/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/hprmr21/Leetcode-Questions/tree/master/0073-set-matrix-zeroes) |
 | [0088-merge-sorted-array](https://github.com/hprmr21/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
@@ -88,6 +91,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/hprmr21/Leetcode-Questions/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/hprmr21/Leetcode-Questions/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/hprmr21/Leetcode-Questions/tree/master/0042-trapping-rain-water) |
 ## Manacher
 |  |
 | ------- |
@@ -101,4 +105,8 @@
 | ------- |
 | [0048-rotate-image](https://github.com/hprmr21/Leetcode-Questions/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/hprmr21/Leetcode-Questions/tree/master/0073-set-matrix-zeroes) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/hprmr21/Leetcode-Questions/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
