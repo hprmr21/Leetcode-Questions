@@ -23,6 +23,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/hprmr21/Leetcode-Questions/tree/master/0005-longest-palindromic-substring) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/hprmr21/Leetcode-Questions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0088-merge-sorted-array](https://github.com/hprmr21/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/hprmr21/Leetcode-Questions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/hprmr21/Leetcode-Questions/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/hprmr21/Leetcode-Questions/tree/master/0148-sort-list) |
@@ -45,6 +46,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/hprmr21/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/hprmr21/Leetcode-Questions/tree/master/0148-sort-list) |
 ## Merge Sort
 |  |
@@ -53,6 +55,7 @@
 ## Array
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/hprmr21/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
 | [0704-binary-search](https://github.com/hprmr21/Leetcode-Questions/tree/master/0704-binary-search) |
 ## Binary Search
 |  |
