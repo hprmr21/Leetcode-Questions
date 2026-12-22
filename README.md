@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/hprmr21/Leetcode-Questions/tree/master/0013-roman-to-integer) |
+| [0073-set-matrix-zeroes](https://github.com/hprmr21/Leetcode-Questions/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/hprmr21/Leetcode-Questions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/hprmr21/Leetcode-Questions/tree/master/0142-linked-list-cycle-ii) |
 ## Linked List
@@ -56,6 +57,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/hprmr21/Leetcode-Questions/tree/master/0048-rotate-image) |
+| [0073-set-matrix-zeroes](https://github.com/hprmr21/Leetcode-Questions/tree/master/0073-set-matrix-zeroes) |
 | [0088-merge-sorted-array](https://github.com/hprmr21/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
 | [0704-binary-search](https://github.com/hprmr21/Leetcode-Questions/tree/master/0704-binary-search) |
 ## Binary Search
@@ -98,4 +100,5 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/hprmr21/Leetcode-Questions/tree/master/0048-rotate-image) |
+| [0073-set-matrix-zeroes](https://github.com/hprmr21/Leetcode-Questions/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
