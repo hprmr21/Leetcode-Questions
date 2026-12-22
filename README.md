@@ -55,6 +55,7 @@
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/hprmr21/Leetcode-Questions/tree/master/0048-rotate-image) |
 | [0088-merge-sorted-array](https://github.com/hprmr21/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
 | [0704-binary-search](https://github.com/hprmr21/Leetcode-Questions/tree/master/0704-binary-search) |
 ## Binary Search
@@ -78,6 +79,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/hprmr21/Leetcode-Questions/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/hprmr21/Leetcode-Questions/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/hprmr21/Leetcode-Questions/tree/master/0050-powx-n) |
 ## Dynamic Programming
 |  |
@@ -92,4 +94,8 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/hprmr21/Leetcode-Questions/tree/master/0022-generate-parentheses) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/hprmr21/Leetcode-Questions/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
