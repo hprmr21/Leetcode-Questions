@@ -9,6 +9,7 @@
 | [0073-set-matrix-zeroes](https://github.com/hprmr21/Leetcode-Questions/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/hprmr21/Leetcode-Questions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/hprmr21/Leetcode-Questions/tree/master/0142-linked-list-cycle-ii) |
+| [0496-next-greater-element-i](https://github.com/hprmr21/Leetcode-Questions/tree/master/0496-next-greater-element-i) |
 ## Linked List
 |  |
 | ------- |
@@ -35,6 +36,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/hprmr21/Leetcode-Questions/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/hprmr21/Leetcode-Questions/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/hprmr21/Leetcode-Questions/tree/master/0496-next-greater-element-i) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/hprmr21/Leetcode-Questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Recursion
 |  |
@@ -62,6 +64,7 @@
 | [0048-rotate-image](https://github.com/hprmr21/Leetcode-Questions/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/hprmr21/Leetcode-Questions/tree/master/0073-set-matrix-zeroes) |
 | [0088-merge-sorted-array](https://github.com/hprmr21/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
+| [0496-next-greater-element-i](https://github.com/hprmr21/Leetcode-Questions/tree/master/0496-next-greater-element-i) |
 | [0704-binary-search](https://github.com/hprmr21/Leetcode-Questions/tree/master/0704-binary-search) |
 ## Binary Search
 |  |
@@ -109,4 +112,5 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/hprmr21/Leetcode-Questions/tree/master/0042-trapping-rain-water) |
+| [0496-next-greater-element-i](https://github.com/hprmr21/Leetcode-Questions/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
