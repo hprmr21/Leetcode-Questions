@@ -91,6 +91,7 @@
 | [0013-roman-to-integer](https://github.com/hprmr21/Leetcode-Questions/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/hprmr21/Leetcode-Questions/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/hprmr21/Leetcode-Questions/tree/master/0050-powx-n) |
+| [0319-bulb-switcher](https://github.com/hprmr21/Leetcode-Questions/tree/master/0319-bulb-switcher) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -116,4 +117,8 @@
 | [0042-trapping-rain-water](https://github.com/hprmr21/Leetcode-Questions/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/hprmr21/Leetcode-Questions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/hprmr21/Leetcode-Questions/tree/master/0503-next-greater-element-ii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/hprmr21/Leetcode-Questions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
